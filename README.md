@@ -1,14 +1,10 @@
 ## Hello, friends! 👋🏻
 
-I'm **Diogo Sousa**: security person, manager of sorts, CISSP, frequent conference speaker, co-leader at [OWASP Lisboa](https://owasp.org/chapters/lisboa), and self-appointed connoisseur of conference swag (socks remain undefeated 🧦).
+I'm **Diogo Sousa**: security engineering leader, CISSP, frequent conference speaker, and co-leader at [OWASP Lisboa](https://owasp.org/chapters/lisboa). Previously, I ran **Ubuntu's vulnerability management strategy** and helped operate the **Canonical CNA** (turns out 50,000+ packages see a lot of CVEs); before that, I managed **Security Engineering & Operations at Platform.sh** (now Upsun).
 
-I love getting on stage to talk about security, open source, and whatever hype cycle needs deflating next (if they're laughing, they're learning). And yes, the wrestling mask and matching t-shirt in my profile picture are entirely on purpose: that's **Blue (Team) Demon**, and I have delivered actual talks dressed like that (the mask doesn't cost extra; the crown is purely ceremonial). People already cared who I was before I put on the mask. Putting it on just made them care more.
+I work where **security engineering, open source sustainability, cryptography, and AI guardrails** collide. Mostly that means cutting through FUD, keeping software seaworthy, and reminding people that LLMs are overeager puppies that still need a leash 🐶. And yes, the wrestling mask in my avatar is entirely on purpose: that's **Blue (Team) Demon**, and I've delivered actual talks dressed like that (the mask doesn't cost extra, the crown is purely ceremonial, and conference socks remain undefeated 🧦).
 
-I work where **security engineering, open source sustainability, cryptography, and AI guardrails** collide. Mostly that means cutting through FUD, keeping software seaworthy, and reminding people that LLMs are overeager puppies that still need a leash 🐶
-
-Previously, I ran **Ubuntu's vulnerability management strategy** and helped operate the **Canonical CNA** (turns out 50,000+ packages are exposed to a lot of CVEs). Before that, I managed **Security Engineering & Operations at Platform.sh** (now Upsun).
-
-Currently on a short break ahead of Q1 2027, building open-source tooling, posting twice-weekly musings on LinkedIn (when inspiration strikes), and prepping for upcoming conferences. Next up: **FOSDEM**! 🇧🇪
+Currently on a short break ahead of Q1 2027 (open to security leadership & advisory conversations), building open-source tooling, writing twice-weekly musings on LinkedIn, and gearing up for **FOSDEM**! 🇧🇪
 
 ***
 
