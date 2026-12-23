@@ -1,10 +1,10 @@
 ## Hello, friends! 👋🏻
 
-I'm **Diogo Sousa**: security engineering leader, CISSP, frequent conference speaker, and co-leader at [OWASP Lisboa](https://owasp.org/chapters/lisboa). Previously, I ran **Ubuntu's vulnerability management strategy** and helped operate the **Canonical CNA** (turns out 50,000+ packages see a lot of CVEs); before that, I managed **Security Engineering & Operations at Platform.sh** (now Upsun).
+I'm **Diogo Sousa**: engineering leader (allegedly, no true king), security specialist, CISSP, mentor to career-switchers, co-leader at [OWASP Lisboa](https://owasp.org/chapters/lisboa), and conference speaker with slightly more memes than recommended by HR (if they're laughing, they're learning). Previously, I ran **Ubuntu's vulnerability management strategy** and helped operate the **Canonical CNA** (turns out 50,000+ packages see a lot of CVEs); before that, I managed **Security Engineering & Operations at Platform.sh** (now Upsun).
 
-I work where **security engineering, open source sustainability, cryptography, and AI guardrails** collide. Mostly that means cutting through FUD, keeping software seaworthy, and reminding people that LLMs are overeager puppies that still need a leash 🐶. And yes, the wrestling mask in my avatar is entirely on purpose: that's **Blue (Team) Demon**, and I've delivered actual talks dressed like that (the mask doesn't cost extra, the crown is purely ceremonial, and conference socks remain undefeated 🧦).
+I spend way too much time where **security engineering, open source sustainability, cryptography, and AI setting your dependencies on fire 🔥** collide. Mostly that means cutting through FUD, keeping software seaworthy, and reminding people that LLMs are overeager puppies that still need a leash 🐶. And yes, the wrestling mask in my avatar is entirely on purpose: that's **Blue (Team) Demon**, and I've delivered actual talks dressed like that (the mask doesn't cost extra, the crown is purely ceremonial, and conference socks remain undefeated 🧦).
 
-Currently on a short break ahead of Q1 2027 (open to security leadership & advisory conversations), building open-source tooling, writing twice-weekly musings on LinkedIn, and gearing up for **FOSDEM**! 🇧🇪
+Currently taking applications for my next team to lead, code with, or help shape from the product side starting **January 2027** (remote is *sine qua non*) 💼. Next up: [FOSSapalooza](https://fossapalooza.eu) and [FOSDEM](https://fosdem.org) in Brussels as a civilian, then [SEI](https://seium.org) at Universidade do Minho in Braga in February as a speaker 🇧🇪🇵🇹
 
 ***
 
@@ -23,3 +23,8 @@ Thoughts? 💭<br />
 Agree? 🤝🏻<br />
 Coffee? ☕<br />
 Tea? 🍵
+
+<!--
+It is pitch black in the raw Markdown. You are likely to be eaten by a grue.
+(If you actually opened the source to find this, drop "grue" when you message me on LinkedIn. Bonus points earned.)
+-->
